@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+}
+
+.login-container {
+    width: 400px;
+    margin: 100px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,.1);
+}
+
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background: #0056b3;
+}
+/* ---------- Navbar ---------- */
+
+.navbar{
+    background:#007bff;
+    color:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+}
+
+.nav-links a:hover{
+    text-decoration:underline;
+}
+
+/* ---------- Dashboard ---------- */
+
+.container{
+    width:90%;
+    margin:40px auto;
+}
+.dashboard-cards{
+    display:flex;
+    gap:20px;
+    margin-top:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    width:250px;
+    border-radius:8px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+.card h1{
+    color:#007bff;
+    font-size:40px;
+}
+/* ---------- Add Student ---------- */
+
+.container h2{
+    margin-bottom:20px;
+}
+
+.form-group{
+    margin-bottom:18px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+textarea{
+    resize:vertical;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    width:auto;
+}
+/* ===== STUDENTS PAGE ONLY STYLING ===== */
+
+/* Container (only for students page if you already use .container everywhere, this is safe minimal styling) */
+.container h2 {
+    margin-bottom: 15px;
+    color: #222;
+}
+
+/* TABLE ONLY */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #fff;
+}
+
+/* HEADER */
+.table th {
+    background: #007bff;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+/* CELLS */
+.table td {
+    padding: 10px;
+    border-bottom: 1px solid #e6e6e6;
+    font-size: 14px;
+    vertical-align: top;
+}
+
+/* ROW HOVER */
+.table tr:hover {
+    background: #f7f9fc;
+}
+
+/* ACTION BUTTONS ONLY INSIDE TABLE */
+.table a {
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: white;
+    font-size: 13px;
+}
+
+/* EDIT BUTTON */
+.table a[href*="edit"] {
+    background: #28a745;
+}
+
+/* DELETE BUTTON */
+.table a[href*="delete"] {
+    background: #dc3545;
+}
+
+/* SUBJECT TEXT WRAP */
+.table td:nth-child(8) {
+    max-width: 220px;
+    word-break: break-word;
+}
+
+/* RESPONSIVE ONLY FOR TABLE */
+@media (max-width: 768px) {
+    .table {
+        font-size: 12px;
+    }
+
+    .table th,
+    .table td {
+        padding: 8px;
+    }
+}
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th {
+    background: #007bff;
+    color: white;
+    padding: 10px;
+}
+
+.table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.table tr:hover {
+    background: #f5f5f5;
+}
+
+.table a {
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+}
+
+.table a[href*="edit"] {
+    background: #28a745;
+}
+
+.table a[href*="delete"] {
+    background: #dc3545;
+}
